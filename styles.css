@@ -1,0 +1,21 @@
+body {
+
+    Background-color: rgb(8, 75, 161);
+    
+    }
+    
+    footer{
+    
+    background-color: black;
+    
+    color: white;
+    position: fixed;
+    position: bottom;
+    
+    left: 0%;
+    bottom: 0px;
+    width: 100%;
+    text-align: center;
+    height: 100px;
+    
+    }
